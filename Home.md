@@ -7,6 +7,8 @@ Welcome to the Qt-SESAM wiki!
 ```
 $ apt-get install qtcreator qt5-dev qttools5-dev-tools g++ libcrypto++-dev
 $ git clone git@github.com:ola-ct/Qt-SESAM.git
+$ cd Qt-SESAM
+$ lrelease ctSESAM.pro
 ```
 
 Open .pro file in newly created directory "Qt-SESAM" with Qt Creator.
