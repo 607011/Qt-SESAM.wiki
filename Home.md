@@ -4,15 +4,34 @@ Welcome to the Qt-SESAM wiki!
 
 (Works with Xubuntu 14.10, Qt 5.4, GCC 4.9.1)
 
-```
-$ apt-get install qtcreator qt5-dev qttools5-dev-tools g++ libcrypto++-dev
-$ git clone git@github.com:ola-ct/Qt-SESAM.git
-$ cd Qt-SESAM
-$ lrelease ctSESAM.pro
-```
+On your console execute the following commands:
 
-Open .pro file in newly created directory "Qt-SESAM" with Qt Creator.
+ 1. To install missing packages:
 
-Accept proposed Qt project configuration.
+  ```
+  sudo apt-get install qtcreator qt5-dev qttools5-dev-tools g++ libcrypto++-dev
+  ```
+
+ 2. To clone the repository (beforehand `cd` to a directory of your choice to store the cloned repository):
+
+  ```
+  git clone git@github.com:ola-ct/Qt-SESAM.git
+  ```
+
+ 3. To enter project directory:
+
+  ```
+  cd Qt-SESAM
+  ```
+
+ 4. To update the language files (currently only for German)
+ 
+  ```
+  lrelease ctSESAM.pro
+  ```
+
+With Qt Creator you can now open the .pro file in newly the created directory "Qt-SESAM".
+
+Accept the proposed Qt project configuration.
 
 Press F5 to compile and run in debug mode.
