@@ -9,13 +9,13 @@ On your console execute the following commands:
  1. To install missing packages:
 
   ```
-  sudo apt-get install qtcreator qt5-dev qttools5-dev-tools g++ libcrypto++-dev
+  sudo apt-get install qtcreator qt5-default qttools5-dev-tools g++ libcrypto++-dev
   ```
 
  2. To clone the repository (beforehand `cd` to a directory of your choice to store the cloned repository):
 
   ```
-  git clone git@github.com:ola-ct/Qt-SESAM.git
+  git clone git://github.com/ola-ct/Qt-SESAM.git
   ```
 
  3. To enter project directory:
