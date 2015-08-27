@@ -1,5 +1,7 @@
 Welcome to the Qt-SESAM wiki!
 
+[![Build Status](https://semaphoreci.com/api/v1/projects/fd3ab095-91da-44aa-9b22-0a3a6b2bdad9/523621/badge.svg)](https://semaphoreci.com/olau/qt-sesam) 
+
 # Build for Linux
 
 (Works with Xubuntu 14.10, Qt 5.4, GCC 4.9.1)
