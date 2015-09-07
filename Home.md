@@ -1,6 +1,35 @@
 Welcome to the Qt-SESAM wiki!
 
-[![Build Status](https://semaphoreci.com/api/v1/projects/fd3ab095-91da-44aa-9b22-0a3a6b2bdad9/523621/badge.svg)](https://semaphoreci.com/olau/qt-sesam) 
+# Build for Windows
+
+Prerequisites: Windows 7 or later, Visual Studio C++ Express/Community Edition 2010 or later, Qt 5.4 or later.
+
+In Qt console window do the following:
+
+ 1. To clone the repository (beforehand `cd` to a directory of your choice to store the cloned repository):
+
+  ```
+  git clone git://github.com/ola-ct/Qt-SESAM.git
+  ```
+
+ 2. To enter project directory:
+
+  ```
+  cd Qt-SESAM
+  ```
+
+ 4. To update the language files (currently only for German)
+ 
+  ```
+  lrelease ctSESAM.pro
+  ```
+
+With Qt Creator you can now open the .pro file in newly the created directory "Qt-SESAM".
+
+Accept the proposed Qt project configuration.
+
+Press F5 to compile and run in debug mode.
+
 
 # Build for Linux
 
