@@ -1,4 +1,8 @@
-Welcome to the Qt-SESAM wiki!
+# Qt SESAM
+
+c't SESAM Password Manager (Qt version)
+
+**Download current version: [2.0.1-ALPHA3](https://github.com/ola-ct/Qt-SESAM/releases/tag/v2.0.1-ALPHA3)**
 
 # Build for Windows
 
