@@ -17,3 +17,8 @@ Prinzipiell läuft Qt SESAM dank [Qt](http://www.qt.io/) auch unter OS X. Das ha
 **Wo finde ich die Datei, in der Qt SESAM seine Einstellungen speichert?**
 
 Alle Einstellungen speichert das Programm in der Datei "QtSESAM.ini" im Order "ct" unterhalb des Anwendungsdatenverzeichnisses des angemeldeten Benutzers. Unter Windows zeigt der Pfad %APPDATA%/ct dorthin (einfach `%APPDATA%/ct` im Explorer eintippen), unter Linux $HOME/.config/ct.
+
+**Ich habe mit der Anwendung experimentiert und habe viele Testdaten eingegeben. Nun möchte ich die Qt SESAM produktiv einsetzen, aber nicht alle Eingaben von Hand löschen. Gibt es eine Möglichkeit, von Null anzufangen?**
+
+Ja, löschen Sie einfach die Datei mit den Einstellungen (siehe vorangehende Frage).
+
