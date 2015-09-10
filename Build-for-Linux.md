@@ -25,7 +25,7 @@ On your console execute the following commands:
  4. To update the language files (currently only for German)
  
   ```
-  lrelease ctSESAM.pro
+  lrelease ctSESAM/ctSESAM.pro
   ```
 
 With Qt Creator you can now open the .pro file in newly the created directory "Qt-SESAM".
