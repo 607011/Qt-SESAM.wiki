@@ -28,8 +28,12 @@ On your console execute the following commands:
   lrelease ctSESAM/ctSESAM.pro
   ```
 
-With Qt Creator you can now open the .pro file in newly the created directory "Qt-SESAM".
+ 5. To build
 
-Accept the proposed Qt project configuration.
+  ```
+  qmake
+  make
+  make check
+  ```
 
-Press F5 to compile and run in debug mode.
+Alternatively to step 5, you may open the .pro file in newly the created directory "Qt-SESAM", accept the proposed Qt project configuration, and press F5 to compile and run in debug mode.
