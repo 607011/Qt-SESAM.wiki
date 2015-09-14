@@ -7,8 +7,10 @@ On your console execute the following commands:
  1. To install missing packages:
 
   ```
-  sudo apt-get install qtcreator qt5-default qttools5-dev-tools g++ libcrypto++-dev
+  sudo apt-get install qt5-default qttools5-dev-tools g++
   ```
+
+  Optionally: ```sudo apt-get install qtcreator```
 
  2. To clone the repository (beforehand `cd` to a directory of your choice to store the cloned repository):
 
