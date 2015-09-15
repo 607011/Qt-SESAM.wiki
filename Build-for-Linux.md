@@ -27,7 +27,7 @@ On your console execute the following commands:
  4. To update the language files (currently only for German)
  
   ```
-  lrelease ctSESAM/ctSESAM.pro
+  lrelease Qt-SESAM/Qt-SESAM.pro
   ```
 
  5. To build
