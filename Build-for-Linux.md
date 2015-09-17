@@ -43,17 +43,29 @@ Alternatively to step 5, you may open the .pro file in newly the created directo
 
 ## openSUSE Tumbleweed
 
+Install needed Qt5 libraries and tools:
+
 ```
-sudo zypper install libqt5-qtbase-common-devel libqt5-qttools-devel
+sudo zypper install libqt5-qtbase-common-devel libqt5-qttools-devel libQt5Concurrent-devel
+```
+
+Clone repository:
+
+```
 git clone git://github.com/ola-ct/Qt-SESAM.git
+```
+
+Build Qt-SESAM:
+
+```
 cd Qt-SESAM
+lrelease Qt-SESAM/Qt-SESAM.pro
 qmake-qt5
 make
 ```
 
-Optional:
+Optionally install Qt Creator:
 
 ```
 sudo zypper install qt-creator
 ```
-
