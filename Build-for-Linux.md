@@ -46,7 +46,7 @@ Alternatively to step 5, you may open the .pro file in newly the created directo
 Install needed Qt5 libraries and tools:
 
 ```
-sudo zypper install libqt5-qtbase-common-devel libqt5-qttools-devel libQt5Concurrent-devel
+sudo zypper install libqt5-qtbase-common-devel libqt5-qttools-devel libQt5Concurrent-devel libQt5Network-devel libQt5Test-devel 
 ```
 
 Clone repository:
