@@ -1,6 +1,13 @@
 # Build for Linux
 
-## Xubuntu 14.10, Qt 5.4, GCC 4.9.1
+## Prerequisites/General remarks
+
+ * Qt ≥ 5.3 including the modules "concurrent", "network" & "test"
+ * C++ compiler that supports C++11, e.g. GCC C++ ≥ 4.6
+
+## Xubuntu 14.10
+
+(Any other recent Ubuntu should also work.)
 
 On your console execute the following commands:
 
