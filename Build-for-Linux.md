@@ -1,6 +1,6 @@
 # Build for Linux
 
-(Works with Xubuntu 14.10, Qt 5.4, GCC 4.9.1)
+## Xubuntu 14.10, Qt 5.4, GCC 4.9.1
 
 On your console execute the following commands:
 
@@ -39,3 +39,21 @@ On your console execute the following commands:
   ```
 
 Alternatively to step 5, you may open the .pro file in newly the created directory "Qt-SESAM", accept the proposed Qt project configuration, and press F5 to compile and run in debug mode.
+
+
+## openSUSE Tumbleweed
+
+```
+sudo zypper install libqt5-qtbase-common-devel libqt5-qttools-devel
+git clone git://github.com/ola-ct/Qt-SESAM.git
+cd Qt-SESAM
+qmake-qt5
+make
+```
+
+Optional:
+
+```
+sudo zypper install qt-creator
+```
+
