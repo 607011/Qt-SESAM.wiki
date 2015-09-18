@@ -2,7 +2,7 @@
 
 c't SESAM Password Manager (Qt version)
 
-**Download current version: [2.0.5](https://github.com/ola-ct/Qt-SESAM/releases/tag/v2.0.5)** ([Changelog](http://www.heise.de/forum/p-23696369/))
+**Download current version: [2.0.5](https://github.com/ola-ct/Qt-SESAM/releases/tag/v2.0.5)**
 
 References:
 
