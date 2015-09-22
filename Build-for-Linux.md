@@ -2,7 +2,7 @@
 
 ## Prerequisites/General remarks
 
- * Qt ≥ 5.3 including the modules "concurrent", "network" & "test"
+ * Qt ≥ 5.3 including the modules "concurrent", "network" and "test"
  * C++ compiler that supports C++11, e.g. GCC C++ ≥ 4.6
 
 ## Xubuntu 14.10
