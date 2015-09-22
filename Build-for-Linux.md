@@ -48,7 +48,7 @@ On your console execute the following commands:
 Alternatively to step 5, you may open the .pro file in newly the created directory "Qt-SESAM", accept the proposed Qt project configuration, and press F5 to compile and run in debug mode.
 
 
-## openSUSE Tumbleweed
+## openSUSE Tumbleweed / Fedora
 
 Install needed Qt5 libraries and tools:
 
