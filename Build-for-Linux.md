@@ -71,6 +71,7 @@ Build Qt-SESAM:
 ```
 cd Qt-SESAM
 lrelease Qt-SESAM/Qt-SESAM.pro
+make clean
 find . -type f -name Makefile -exec rm {} \;
 qmake-qt5
 make
