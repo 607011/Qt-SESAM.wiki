@@ -1,13 +1,25 @@
 # Build for Linux
 
-## Prerequisites/General remarks
+## Prerequisites
 
  * Qt ≥ 5.3 including the modules "concurrent", "network" and "test"
  * C++ compiler that supports C++11, e.g. GCC C++ ≥ 4.6
 
-## Xubuntu 14.10
+## Ensuring pristine builds
 
-(Any other recent Ubuntu should also work.)
+In some cases `qmake` or `qmake-qt5` don't rebuild the Makefiles correctly after updating the repo with `git pull`. This may lead to compiler, linker and runtime errors. The prevent these please execute
+
+```
+make clean
+find . -type f -name Makefile -exec rm {} \;
+```
+
+before proceeding with `qmake` or `qmake-qt5` (see below).
+
+
+## Ubuntu
+
+(Tested on Xubuntu 14.10, but all other recent Ubuntus should also work.)
 
 On your console execute the following commands:
 
@@ -45,9 +57,6 @@ On your console execute the following commands:
   make check
   ```
 
-Alternatively to step 5, you may open the .pro file in newly the created directory "Qt-SESAM", accept the proposed Qt project configuration, and press F5 to compile and run in debug mode.
-
-
 ## openSUSE Tumbleweed / Fedora
 
 Install needed Qt5 libraries and tools:
@@ -71,14 +80,6 @@ Build Qt-SESAM:
 ```
 cd Qt-SESAM
 lrelease Qt-SESAM/Qt-SESAM.pro
-make clean
-find . -type f -name Makefile -exec rm {} \;
 qmake-qt5
 make
-```
-
-Optionally install Qt Creator:
-
-```
-sudo zypper install qt-creator
 ```
