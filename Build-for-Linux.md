@@ -7,7 +7,7 @@
 
 ## Ensuring pristine builds
 
-In some cases `qmake` or `qmake-qt5` don't rebuild the Makefiles correctly after updating the repo with `git pull`. This may lead to compiler, linker and runtime errors. The prevent these please execute
+In some cases `qmake` or `qmake-qt5` don't rebuild the Makefiles correctly after updating the repo with `git pull`. This may lead to compiler, linker and runtime errors. To prevent these please execute
 
 ```
 make clean
