@@ -22,7 +22,7 @@ Alle Einstellungen speichert das Programm in der Datei "QtSESAM.ini" im Order "c
 
 Ja, löschen Sie einfach die Datei mit den Einstellungen (siehe vorangehende Frage).
 
-**Ich bin Linux-User und will immer die neueste Version von Qt-SESAM verwenden. Daher kompiliere ich die Software selbst aus den Quelltexten, die ich von GitHub mit `git pull` aus dem Master-Branch ziehe. Manchmal kommt vor, dass neue Features nicht im kompilierten Binary auftauchen. Was läuft da schief?**
+**Ich bin Linux-User und will immer die neueste Version von Qt-SESAM verwenden. Daher kompiliere ich die Software selbst aus den Quelltexten, die ich von GitHub mit `git pull` aus dem Master-Branch ziehe. Manchmal kommt es vor, dass neue Features nicht im kompilierten Binary auftauchen. Was läuft da schief?**
 
 Der Build-Mechanismus von Qt hat leider ein paar Macken: `qmake` und `make` "übersehen" manchmal geänderte Dateien. In solchen Fällen sollten Sie einen vollständigen Rebuild veranlassen. Das geht mit:
 
