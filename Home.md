@@ -2,9 +2,15 @@
 
 c't SESAM Password Manager (Qt version)
 
-**Download current version: [2.0.5](https://github.com/ola-ct/Qt-SESAM/releases/tag/v2.0.5)**
+##Download current versions
 
-References:
+ * [v2.0.6](https://github.com/ola-ct/Qt-SESAM/releases/tag/v2.0.6) for OS X
+ * [v2.0.5](https://github.com/ola-ct/Qt-SESAM/releases/tag/v2.0.5) for Windows
+
+
+__<a href="https://twitter.com/ctSESAM">Stay up to date with the latest releases by following us on Twitter.</a>__
+
+## Good to know
 
  - [Oliver Lau, Sesam, öffne dich!, Passwörter verwalten mit c't SESAM, c't 20/15, S. 182](http://www.heise.de/ct/ausgabe/2015-20-Passwoerter-verwalten-mit-c-t-SESAM-2793210.html)
  - [Oliver Lau, Aus kurz wird lang, Passwörter sicher speichern mit Hilfe von PBKDF2, c't 17/15, S. 180](http://heise.de/-2753149)
