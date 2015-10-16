@@ -8,7 +8,7 @@ c't SESAM Password Manager (Qt version)
 
 ## Download pre-releases
 
- * [v2.1.0-BETA](https://github.com/ola-ct/Qt-SESAM/releases/tag/v2.1.0-BETA) for Windows
+ * [v2.1.0-BETA2](https://github.com/ola-ct/Qt-SESAM/releases/tag/v2.1.0-BETA2) for Windows
 
 __<a href="https://twitter.com/ctSESAM">Stay up to date with the latest releases by following us on Twitter.</a>__
 
