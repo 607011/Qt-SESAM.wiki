@@ -1,40 +1,22 @@
 # FAQ
 
-**Wo kann ich den Windows-Installer herunterladen?**
 
-Den aktuellen Installer finden Sie auf GitHub unter [https://github.com/ola-ct/Qt-SESAM/releases](https://github.com/ola-ct/Qt-SESAM/releases).
+## Allgemeines
 
-Vergewissern Sie sich nach dem Download, dass die Prüfsumme der heruntergeladenen Datei mit der im Release-Text veröffentlichten übereinstimmt. Die Windows-Shell-Erweiterung [HashCheck](http://code.kliu.org/hashcheck/) hilft Ihnen dabei.
+**Was macht Qt-SESAM besser als ein On-the-fly-Passwortgenerator wie die Master Pass App?**
 
-**Ich bin Linux-Nutzer. Gibt es kein Debian-Paket von Qt SESAM, das ich installieren könnte?**
+Qt-SESAM läuft unter Windows, Linux, Mac OS X und Android.
 
-Zurzeit gibt es leider kein Debian-Paket. Es ist aber eines [geplant](https://github.com/ola-ct/Qt-SESAM/issues/19). Bis das fertig ist, müssen Sie [Qt SESAM selbst kompilieren](https://github.com/ola-ct/Qt-SESAM/wiki/Build-for-Linux).
+Qt-SESAM ist komfortabler: Statt ständig Master-Passwort, Domain-Name, Benutzername und gegebenenfalls noch weitere Einstellungen eingeben zu müssen, benötigen Sie nur noch das Master-Passwort. Alles andere kommt aus der verschlüsselten Konfigurationsdatei.
 
-**Wie sieht es mit der Unterstützung von Mac OS X aus?**
 
-Qt-SESAM läuft dank [Qt](http://www.qt.io/) auch unter OS X. Sie finden [das App-Paket als DMG-Datei unter den Releases](https://github.com/ola-ct/Qt-SESAM/releases).
+**Was macht Qt-SESAM besser als ein Password-Container wie Password Safe?**
 
-**Wo finde ich die Datei, in der Qt-SESAM lokal seine Einstellungen speichert?**
+Sollte es einem Angreifer gelingen, die Einstellungen zu entschlüsseln, so lägen ihm bei einem klassischen Passwort-Container die Passwörter im Klartext vor. Bei Qt-SESAM sieht er jedoch nur die Einstellungen, die erst zusammen mit dem Master-Passwort zum Dienstpasswort führen. Aber das Master-Passwort hat der Angreifer nicht. Qt-SESAM ist daher sicherer als ein klassischer Passwort-Container.
 
-Alle Einstellungen speichert das Programm in der Datei "QtSESAM.ini" im Order "ct" unterhalb des Anwendungsdatenverzeichnisses des angemeldeten Benutzers. Unter Windows zeigt der Pfad %APPDATA%/ct dorthin (einfach `%APPDATA%/ct` im Explorer eintippen), unter Linux $HOME/.config/ct.
+Wie auch immer: Ist der Angreifer im Besitz des Master-Passworts, dann ist Polen offen, sowohl bei klassischen Passwort-Containern, als auch bei Qt-SESAM.
 
-**Ich habe mit der Anwendung experimentiert und habe viele Testdaten eingegeben. Nun möchte ich die Qt SESAM produktiv einsetzen, aber nicht alle Eingaben von Hand löschen. Gibt es eine Möglichkeit, von Null anzufangen?**
 
-Ja, löschen Sie einfach die Datei mit den Einstellungen (siehe vorangehende Frage).
-
-**Ich bin Linux-User und will immer die neueste Version von Qt-SESAM verwenden. Daher kompiliere ich die Software selbst aus den Quelltexten, die ich von GitHub mit `git pull` aus dem Master-Branch ziehe. Manchmal kommt es vor, dass neue Features nicht im kompilierten Binary auftauchen. Was läuft da schief?**
-
-Der Build-Mechanismus von Qt hat leider ein paar Macken: `qmake` und `make` "übersehen" manchmal geänderte Dateien. In solchen Fällen sollten Sie einen vollständigen Rebuild veranlassen. Das geht mit:
-
-```
-git pull
-make clean
-find . -type f -name Makefile -exec rm {} \;
-qmake
-make
-```
-
-Fedora- und openSUSE-Anwender tippen `qmake-qt5` statt `qmake`. Siehe auch [Build for Linux](../Build for Linux).
 
 **Qt-SESAM generiert für jede Domain ein zufälliges Salt und speichert das in der Konfigurationsdatei. Wenn die Datei verloren geht, sind alle Passwörter hin. Wie schütze ich mich gegen den Verlust?**
 
@@ -51,16 +33,44 @@ Qt-SESAM generiert aus dem KGK nicht nur die Dienstpasswörter, sondern erzeugt 
 
 Die Daten in der Konfigurationsdatei sind AES-verschlüsselt. Der 256 Bit lange Schlüssel wird aus Ihrem Masterpasswort generiert. Nur wenn das Passwort sehr kurz ist, hat der Angreifer eine realistische Chance, die Daten zu entschlüsseln. Bei langen Passwörtern (mindestens 10 Zeichen) ist ein Angriff gegen AES-256 praktisch unmöglich, auch dann, wenn der Angreifer Kenntnisse über die Struktur des gesuchten Klartextes hat. c't SESAM verwendet JSON-Daten, die ein Hacker leicht automatisiert als solche erkennen kann, während er zum Entschlüsseln der Konfigurationsdaten einen AES-Schlüssel nach dem anderen aus insgesamt 2^256 möglichen durchprobiert. Aber selbst, wenn er das geschafft haben sollte, kennt er immer noch nicht den KGK oder Masterpasswort.
 
+## Installation
 
-**Was macht Qt-SESAM besser als ein On-the-fly-Passwortgenerator wie die Master Pass App?**
+**Wo kann ich den Windows-Installer herunterladen?**
 
-Qt-SESAM läuft unter Windows, Linux, Mac OS X und Android.
+Den aktuellen Installer finden Sie auf GitHub unter [https://github.com/ola-ct/Qt-SESAM/releases](https://github.com/ola-ct/Qt-SESAM/releases).
 
-Qt-SESAM ist komfortabler: Statt ständig Master-Passwort, Domain-Name, Benutzername und gegebenenfalls noch weitere Einstellungen eingeben zu müssen, benötigen Sie nur noch das Master-Passwort. Alles andere kommt aus der verschlüsselten Konfigurationsdatei.
+Vergewissern Sie sich nach dem Download, dass die Prüfsumme der heruntergeladenen Datei mit der im Release-Text veröffentlichten übereinstimmt. Die Windows-Shell-Erweiterung [HashCheck](http://code.kliu.org/hashcheck/) hilft Ihnen dabei.
+
+**Ich bin Linux-Nutzer. Gibt es kein Debian-Paket von Qt SESAM, das ich installieren könnte?**
+
+Zurzeit gibt es leider kein Debian-Paket. Es ist aber eines [geplant](https://github.com/ola-ct/Qt-SESAM/issues/19). Bis das fertig ist, müssen Sie [Qt SESAM selbst kompilieren](https://github.com/ola-ct/Qt-SESAM/wiki/Build-for-Linux).
+
+**Wie sieht es mit der Unterstützung von Mac OS X aus?**
+
+Qt-SESAM läuft dank [Qt](http://www.qt.io/) auch unter OS X. Sie finden [das App-Paket als DMG-Datei unter den Releases](https://github.com/ola-ct/Qt-SESAM/releases).
 
 
-**Was macht Qt-SESAM besser als ein Password-Container wie Password Safe?**
+**Ich bin Linux-User und will immer die neueste Version von Qt-SESAM verwenden. Daher kompiliere ich die Software selbst aus den Quelltexten, die ich von GitHub mit `git pull` aus dem Master-Branch ziehe. Manchmal kommt es vor, dass neue Features nicht im kompilierten Binary auftauchen. Was läuft da schief?**
 
-Sollte es einem Angreifer gelingen, die Einstellungen zu entschlüsseln, so lägen ihm bei einem klassischen Passwort-Container die Passwörter im Klartext vor. Bei Qt-SESAM sieht er jedoch nur die Einstellungen, die erst zusammen mit dem Master-Passwort zum Dienstpasswort führen. Aber das Master-Passwort hat der Angreifer nicht. Qt-SESAM ist daher sicherer als ein klassischer Passwort-Container.
+Der Build-Mechanismus von Qt hat leider ein paar Macken: `qmake` und `make` "übersehen" manchmal geänderte Dateien. In solchen Fällen sollten Sie einen vollständigen Rebuild veranlassen. Das geht mit:
 
-Wie auch immer: Ist der Angreifer im Besitz des Master-Passworts, dann ist Polen offen, sowohl bei klassischen Passwort-Containern, als auch bei Qt-SESAM.
+```
+git pull
+make clean
+find . -type f -name Makefile -exec rm {} \;
+qmake
+make
+```
+
+Fedora- und openSUSE-Anwender tippen `qmake-qt5` statt `qmake`. Siehe auch [Build for Linux](../Build for Linux).
+
+
+## Nutzung
+
+**Wo finde ich die Datei, in der Qt-SESAM lokal seine Einstellungen speichert?**
+
+Alle Einstellungen speichert das Programm in der Datei "QtSESAM.ini" im Order "ct" unterhalb des Anwendungsdatenverzeichnisses des angemeldeten Benutzers. Unter Windows zeigt der Pfad %APPDATA%/ct dorthin (einfach `%APPDATA%/ct` im Explorer eintippen), unter Linux $HOME/.config/ct.
+
+**Ich habe mit der Anwendung experimentiert und habe viele Testdaten eingegeben. Nun möchte ich die Qt SESAM produktiv einsetzen, aber nicht alle Eingaben von Hand löschen. Gibt es eine Möglichkeit, von Null anzufangen?**
+
+Ja, löschen Sie einfach die Datei mit den Einstellungen (siehe vorangehende Frage).
