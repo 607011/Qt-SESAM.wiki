@@ -26,7 +26,7 @@ Das Qt-SESAM ist darauf optimiert, dass Einstellungen über einen Server synchro
 **Klassische On-the-fly-Passwortgeneratoren, die wie Qt-SESAM intern mit einem Schlüsselerweiterungsalgorithmus wie PBKDF2 arbeiten, generieren falsche Dienstpasswörter, wenn man das falsche Masterpasswort eingibt. Wie ist es möglich, dass man bei Qt-SESAM das Masterpasswort ändern kann, ohne dass sich die generierten Dienstpasswörter ändern?**
 
 Qt-SESAM benutzt das Masterpasswort, um einen internen Wert von 64 Bytes Länge (Key Generation Key, KGK) zu entschlüsseln. Dieses KGK wird bei der erstmaligen Verwendung von Qt-SESAM zufällig gewählt. 
-Qt-SESAM generiert aus dem KGK nicht nur die Dienstpasswörter, sondern erzeugt auch einen Key, mit dem die Einstellungen verschlüsseln werden. Wird das Masterpasswort geändert, bleibt der KGK gleich und demzufolge auch die daraus geerierten Dienstpasswörter.
+Qt-SESAM generiert aus dem KGK nicht nur die Dienstpasswörter, sondern erzeugt auch einen Key, mit dem die Einstellungen verschlüsseln werden. Wird das Masterpasswort geändert, bleibt der KGK gleich und demzufolge auch die daraus generierten Dienstpasswörter.
 
 
 **Wenn jemand die Qt-SESAM-Konfigurationsdatei klaut, zum Beispiel aus der Cloud, kann er diese dann in aller Ruhe knacken?**
