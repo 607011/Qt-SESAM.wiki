@@ -32,6 +32,7 @@ Qt-SESAM generiert aus dem KGK nicht nur die Dienstpasswörter, sondern erzeugt 
 
 Die Daten in der Konfigurationsdatei sind [AES](https://en.wikipedia.org/wiki/Advanced_Encryption_Standard)-verschlüsselt. Der 256 Bit lange Schlüssel wird aus Ihrem Masterpasswort generiert. Nur wenn das Passwort sehr kurz ist, hat der Angreifer eine realistische Chance, die Daten zu entschlüsseln. Bei langen Passwörtern (mindestens 10 Zeichen) ist ein Angriff gegen AES-256 praktisch unmöglich, auch dann, wenn der Angreifer Kenntnisse über die Struktur des gesuchten Klartextes hat. c't SESAM verwendet [JSON](https://en.wikipedia.org/wiki/JSON)-Daten, die ein Hacker leicht automatisiert als solche erkennen kann, während er zum Entschlüsseln der Konfigurationsdaten einen AES-Schlüssel nach dem anderen aus insgesamt 2^256 möglichen durchprobiert. Aber selbst, wenn er das geschafft haben sollte, kennt er immer noch nicht den KGK oder Masterpasswort.
 
+
 ## Installation
 
 **Wo kann ich den Windows-Installer herunterladen?**
