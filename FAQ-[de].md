@@ -3,27 +3,26 @@
 
 ## Allgemeines
 
-**Was macht Qt-SESAM besser als ein On-the-fly-Passwortgenerator wie die Master Pass App?**
+**Was macht Qt-SESAM besser als ein On-the-fly-Passwortgenerator wie die [Masterpassword App](http://masterpasswordapp.com/)?**
 
 Qt-SESAM läuft unter Windows, Linux, Mac OS X und Android.
 
 Qt-SESAM ist komfortabler: Statt ständig Master-Passwort, Domain-Name, Benutzername und gegebenenfalls noch weitere Einstellungen eingeben zu müssen, benötigen Sie nur noch das Master-Passwort. Alles andere kommt aus der verschlüsselten Konfigurationsdatei.
 
 
-**Was macht Qt-SESAM besser als ein Password-Container wie Password Safe?**
+**Was macht Qt-SESAM besser als ein Password-Container wie [Password Safe](http://passwordsafe.sourceforge.net/)?**
 
 Sollte es einem Angreifer gelingen, die Einstellungen zu entschlüsseln, so lägen ihm bei einem klassischen Passwort-Container die Passwörter im Klartext vor. Bei Qt-SESAM sieht er jedoch nur die Einstellungen, die erst zusammen mit dem Master-Passwort zum Dienstpasswort führen. Aber das Master-Passwort hat der Angreifer nicht. Qt-SESAM ist daher sicherer als ein klassischer Passwort-Container.
 
 Wie auch immer: Ist der Angreifer im Besitz des Master-Passworts, dann ist Polen offen, sowohl bei klassischen Passwort-Containern, als auch bei Qt-SESAM.
 
 
-
-**Qt-SESAM generiert für jede Domain ein zufälliges Salt und speichert das in der Konfigurationsdatei. Wenn die Datei verloren geht, sind alle Passwörter hin. Wie schütze ich mich gegen den Verlust?**
+**Qt-SESAM generiert für jede Domain ein zufälliges [Salt](https://en.wikipedia.org/wiki/Salt_(cryptography)) und speichert das in der Konfigurationsdatei. Wenn die Datei verloren geht, sind alle Passwörter hin. Wie schütze ich mich gegen den Verlust?**
 
 Das Qt-SESAM ist darauf optimiert, dass Einstellungen über einen Server synchronisiert werden. Da dann schon bei zwei benutzten Geräten drei Kopien der verschlüsselten Einstellungen existieren, ist die Gefahr gering, dass die Einstellungen verloren gehen. Sie können Qt-SESAM auch ohne Synchronisation nutzen, müssen dann aber besonders gut auf die Konfigurationsdaten aufpassen. Backups wichtiger Dateien sind ohnehin kein schlechte Idee.
 
 
-**Klassische On-the-fly-Passwortgeneratoren, die wie Qt-SESAM intern mit einem Schlüsselerweiterungsalgorithmus wie PBKDF2 arbeiten, generieren falsche Dienstpasswörter, wenn man das falsche Masterpasswort eingibt. Wie ist es möglich, dass man bei Qt-SESAM das Masterpasswort ändern kann, ohne dass sich die generierten Dienstpasswörter ändern?**
+**Klassische On-the-fly-Passwortgeneratoren, die wie Qt-SESAM intern mit einem Schlüsselerweiterungsalgorithmus wie [PBKDF2](https://en.wikipedia.org/wiki/PBKDF2) arbeiten, generieren falsche Dienstpasswörter, wenn man das falsche Masterpasswort eingibt. Wie ist es möglich, dass man bei Qt-SESAM das Masterpasswort ändern kann, ohne dass sich die generierten Dienstpasswörter ändern?**
 
 Qt-SESAM benutzt das Masterpasswort, um einen internen Wert von 64 Bytes Länge (Key Generation Key, KGK) zu entschlüsseln. Dieses KGK wird bei der erstmaligen Verwendung von Qt-SESAM zufällig gewählt. 
 Qt-SESAM generiert aus dem KGK nicht nur die Dienstpasswörter, sondern erzeugt auch einen Key, mit dem die Einstellungen verschlüsseln werden. Wird das Masterpasswort geändert, bleibt der KGK gleich und demzufolge auch die daraus generierten Dienstpasswörter.
@@ -31,7 +30,7 @@ Qt-SESAM generiert aus dem KGK nicht nur die Dienstpasswörter, sondern erzeugt 
 
 **Wenn jemand die Qt-SESAM-Konfigurationsdatei klaut, zum Beispiel aus der Cloud, kann er diese dann in aller Ruhe knacken?**
 
-Die Daten in der Konfigurationsdatei sind AES-verschlüsselt. Der 256 Bit lange Schlüssel wird aus Ihrem Masterpasswort generiert. Nur wenn das Passwort sehr kurz ist, hat der Angreifer eine realistische Chance, die Daten zu entschlüsseln. Bei langen Passwörtern (mindestens 10 Zeichen) ist ein Angriff gegen AES-256 praktisch unmöglich, auch dann, wenn der Angreifer Kenntnisse über die Struktur des gesuchten Klartextes hat. c't SESAM verwendet JSON-Daten, die ein Hacker leicht automatisiert als solche erkennen kann, während er zum Entschlüsseln der Konfigurationsdaten einen AES-Schlüssel nach dem anderen aus insgesamt 2^256 möglichen durchprobiert. Aber selbst, wenn er das geschafft haben sollte, kennt er immer noch nicht den KGK oder Masterpasswort.
+Die Daten in der Konfigurationsdatei sind [AES](https://en.wikipedia.org/wiki/Advanced_Encryption_Standard)-verschlüsselt. Der 256 Bit lange Schlüssel wird aus Ihrem Masterpasswort generiert. Nur wenn das Passwort sehr kurz ist, hat der Angreifer eine realistische Chance, die Daten zu entschlüsseln. Bei langen Passwörtern (mindestens 10 Zeichen) ist ein Angriff gegen AES-256 praktisch unmöglich, auch dann, wenn der Angreifer Kenntnisse über die Struktur des gesuchten Klartextes hat. c't SESAM verwendet [JSON](https://en.wikipedia.org/wiki/JSON)-Daten, die ein Hacker leicht automatisiert als solche erkennen kann, während er zum Entschlüsseln der Konfigurationsdaten einen AES-Schlüssel nach dem anderen aus insgesamt 2^256 möglichen durchprobiert. Aber selbst, wenn er das geschafft haben sollte, kennt er immer noch nicht den KGK oder Masterpasswort.
 
 ## Installation
 
