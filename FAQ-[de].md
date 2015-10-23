@@ -39,6 +39,10 @@ Die Daten in der Konfigurationsdatei sind [AES](https://en.wikipedia.org/wiki/Ad
 
 Das c't-SESAM-Team hat derzeit nichts in der Richtung in Planung. Es hat sich allerdings jemand gemeldet, der c't SESAM aufs iPhone/iPad bringen will. Ob und wann eine iOS-Edition fertig wird, lässt sich jedoch nicht sagen.
 
+**Wie sieht es mit der Unterstützung von Mac OS X aus?**
+
+Qt-SESAM läuft dank [Qt](http://www.qt.io/) auch unter OS X. Sie finden [das App-Paket als DMG-Datei unter den Releases](https://github.com/ola-ct/Qt-SESAM/releases).
+
 
 ## Installation
 
@@ -51,10 +55,6 @@ Vergewissern Sie sich nach dem Download, dass die Prüfsumme der heruntergeladen
 **Ich bin Linux-Nutzer. Gibt es kein Debian-Paket von Qt SESAM, das ich installieren könnte?**
 
 Zurzeit gibt es leider kein Debian-Paket. Es ist aber eines [geplant](https://github.com/ola-ct/Qt-SESAM/issues/19). Bis das fertig ist, müssen Sie [Qt SESAM selbst kompilieren](https://github.com/ola-ct/Qt-SESAM/wiki/Build-for-Linux).
-
-**Wie sieht es mit der Unterstützung von Mac OS X aus?**
-
-Qt-SESAM läuft dank [Qt](http://www.qt.io/) auch unter OS X. Sie finden [das App-Paket als DMG-Datei unter den Releases](https://github.com/ola-ct/Qt-SESAM/releases).
 
 
 **Ich bin Linux-User und will immer die neueste Version von Qt-SESAM verwenden. Daher kompiliere ich die Software selbst aus den Quelltexten, die ich von GitHub mit `git pull` aus dem Master-Branch ziehe. Manchmal kommt es vor, dass neue Features nicht im kompilierten Binary auftauchen. Was läuft da schief?**
