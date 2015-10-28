@@ -35,6 +35,11 @@ Die Daten in der Konfigurationsdatei sind [AES](https://en.wikipedia.org/wiki/Ad
 
 ## Distributionen
 
+**Wird es eine Android-Version geben?**
+
+Ja, eine [c't-SESAM-Android-App](https://github.com/pinae/ctSESAM-android) ist fast fertig. Sie wird vorläufig nicht ganz so umfangreich wie Qt-SESAM sein, aber kompatibel dazu.
+
+
 **Wird es eine Version für iOS geben?**
 
 Das c't-SESAM-Team hat derzeit nichts in der Richtung in Planung. Es hat sich allerdings jemand gemeldet, der c't SESAM aufs iPhone/iPad bringen will. Ob und wann eine iOS-Edition fertig wird, lässt sich jedoch nicht sagen.
@@ -95,4 +100,3 @@ DELETE FROM domains WHERE userid = "id";
 ```
 
 `id` ist durch die tatsächliche Kennung zu ersetzen, die Sie in Qt-SESAM unter "Extras/Optionen/Synchronisieren/Sync-Server/Benutzername" eingetragen haben.
-
