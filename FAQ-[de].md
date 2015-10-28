@@ -78,6 +78,21 @@ Fedora- und openSUSE-Anwender tippen `qmake-qt5` statt `qmake`. Siehe auch [Buil
 
 Alle Einstellungen speichert das Programm in der Datei "QtSESAM.ini" im Order "ct" unterhalb des Anwendungsdatenverzeichnisses des angemeldeten Benutzers. Unter Windows zeigt der Pfad %APPDATA%/ct dorthin (einfach `%APPDATA%/ct` im Explorer eintippen), unter Linux $HOME/.config/ct.
 
-**Ich habe mit der Anwendung experimentiert und habe viele Testdaten eingegeben. Nun möchte ich die Qt SESAM produktiv einsetzen, aber nicht alle Eingaben von Hand löschen. Gibt es eine Möglichkeit, von Null anzufangen?**
+**Ich habe mit der Anwendung experimentiert und habe viele Testdaten eingegeben. Nun möchte ich die Qt-SESAM produktiv einsetzen, aber nicht alle Eingaben von Hand löschen. Gibt es eine Möglichkeit, von Null anzufangen?**
 
 Ja, löschen Sie einfach die Datei mit den Einstellungen (siehe vorangehende Frage).
+
+Wenn Sie den [Synchronisationsserver](https://github.com/ola-ct/ctSESAM-server) verwenden, müssen Sie außerdem den Datensatz des Users löschen, mit dessen Kennung Sie sich angemeldet haben. Das geht mit der SQLite3-Kommandozeilenanwendung. Befindet sich die Datenbank beispielsweise in der Datei /var/www/sqlite/ctSESAM-server.sqlite, tippen Sie Folgendes im Terminal ein:
+
+```
+sqlite3 /var/www/sqlite/ctSESAM-server.sqlite
+```
+
+In SQLite3 führen Sie folgenden SQL-Befehl aus:
+
+```
+DELETE FROM domains WHERE userid = "id";
+```
+
+`id` ist durch die tatsächliche Kennung zu ersetzen, die Sie in Qt-SESAM unter "Extras/Optionen/Synchronisieren/Sync-Server/Benutzername" eingetragen haben.
+
