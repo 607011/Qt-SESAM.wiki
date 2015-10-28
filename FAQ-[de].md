@@ -5,7 +5,7 @@
 
 **Was macht Qt-SESAM besser als ein On-the-fly-Passwortgenerator wie die [Masterpassword App](http://masterpasswordapp.com/)?**
 
-Qt-SESAM läuft unter Windows, Linux, Mac OS X und Android.
+Qt-SESAM läuft unter Windows, Linux, Mac OS X. In Kürze wird es eine dazu kompatible Android-Version geben.
 
 Qt-SESAM ist komfortabler: Statt ständig Master-Passwort, Domain-Name, Benutzername und gegebenenfalls noch weitere Einstellungen eingeben zu müssen, benötigen Sie nur noch das Master-Passwort. Alles andere kommt aus der verschlüsselten Konfigurationsdatei.
 
