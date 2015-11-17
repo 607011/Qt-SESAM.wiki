@@ -70,6 +70,7 @@ Der Build-Mechanismus von Qt hat leider ein paar Macken: `qmake` und `make` "üb
 git pull
 make clean
 find . -type f -name Makefile -exec rm {} \;
+lrelease Qt-SESAM/Qt-SESAM.pro
 qmake
 make
 ```
