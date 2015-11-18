@@ -79,7 +79,7 @@ Build Qt-SESAM:
 
 ```
 cd Qt-SESAM
-lrelease Qt-SESAM/Qt-SESAM.pro
+lrelease-qt5 Qt-SESAM/Qt-SESAM.pro
 qmake-qt5
 make
 ```
