@@ -19,7 +19,7 @@ Wie auch immer: Ist der Angreifer im Besitz des Master-Passworts, dann ist Polen
 
 **Qt-SESAM generiert für jede Domain ein zufälliges [Salt](https://en.wikipedia.org/wiki/Salt_(cryptography)) und speichert das in der Konfigurationsdatei. Wenn die Datei verloren geht, sind alle Passwörter hin. Wie schütze ich mich gegen den Verlust?**
 
-Das Qt-SESAM ist darauf optimiert, dass Einstellungen über einen Server synchronisiert werden. Da dann schon bei zwei benutzten Geräten drei Kopien der verschlüsselten Einstellungen existieren, ist die Gefahr gering, dass die Einstellungen verloren gehen. Sie können Qt-SESAM auch ohne Synchronisation nutzen, müssen dann aber besonders gut auf die Konfigurationsdaten aufpassen. Backups wichtiger Dateien sind ohnehin kein schlechte Idee.
+Qt-SESAM ist darauf optimiert, dass Einstellungen über einen Server synchronisiert werden. Da dann schon bei zwei benutzten Geräten drei Kopien der verschlüsselten Einstellungen existieren, ist die Gefahr gering, dass die Einstellungen verloren gehen. Sie können Qt-SESAM auch ohne Synchronisation nutzen, müssen dann aber besonders gut auf die Konfigurationsdaten aufpassen. Backups wichtiger Dateien sind ohnehin kein schlechte Idee.
 
 
 **Klassische On-the-fly-Passwortgeneratoren, die wie Qt-SESAM intern mit einem Schlüsselerweiterungsalgorithmus wie [PBKDF2](https://en.wikipedia.org/wiki/PBKDF2) arbeiten, generieren falsche Dienstpasswörter, wenn man das falsche Masterpasswort eingibt. Wie ist es möglich, dass man bei Qt-SESAM das Masterpasswort ändern kann, ohne dass sich die generierten Dienstpasswörter ändern?**
