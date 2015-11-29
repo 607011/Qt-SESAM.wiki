@@ -19,7 +19,7 @@ before proceeding with `qmake` or `qmake-qt5` (see below).
 
 ## Ubuntu
 
-(Tested on Xubuntu 14.10, but all other recent Ubuntus should also work.)
+(Tested on Xubuntu 14.10 and Ubuntu 15.10.
 
 On your console execute the following commands:
 
