@@ -90,9 +90,8 @@ make
 Install required Qt5 libraries and tools:
 
 ```
-sudo dnf install libqt5-qtbase-common-devel \
-  
-  rpm-build
+
+```sudo dnf install qt5-linguist.x86_64 qt5-qttools.x86_64 qt5-qtbase.x86_64 qt5-qdoc.x86_64 qt5-qtscript.x86_64 qt5-qtwebkit.x86_64 qt5-qtbase-gui.x86_64 qt5-qtmultimedia.x86_64 qt5-assistant.x86_64 qt5-qtwebsockets.x86_64 qt5-designer.x86_64 qt5-qt3d-devel.x86_64 qt5-qttools-libs-help.x86_64 qt5-qtsvg-devel.x86_64 qt5-qtbase-devel.x86_64 qt5-qtimageformats.x86_64 qt5-qttools-devel.x86_64 poppler-qt5-devel.x86_64 qt5-qtscript-devel.x86_64 qt5-qtgraphicaleffects.x86_64 qtkeychain-qt5-devel.x86_64 qt5-qtmultimedia-devel.x86_64 qcommandline-qt5-devel.x86_64 qt5-qttools-libs-designercomponents.x86_64 qtsingleapplication-qt5-devel.x86_64 gcc 
 ```
 
 Clone repository:
