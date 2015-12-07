@@ -57,9 +57,9 @@ On your console execute the following commands:
   make check
   ```
 
-## openSUSE Tumbleweed / Fedora
+## openSUSE Tumbleweed
 
-Install needed Qt5 libraries and tools:
+Install required Qt5 libraries and tools:
 
 ```
 sudo zypper install libqt5-qtbase-common-devel \
@@ -67,6 +67,32 @@ sudo zypper install libqt5-qtbase-common-devel \
   libQt5Concurrent-devel \
   libQt5Network-devel \
   libQt5Test-devel 
+```
+
+Clone repository:
+
+```
+git clone git://github.com/ola-ct/Qt-SESAM.git
+```
+
+Build Qt-SESAM:
+
+```
+cd Qt-SESAM
+lrelease-qt5 Qt-SESAM/Qt-SESAM.pro
+qmake-qt5
+make
+```
+
+
+## Fedora 23
+
+Install required Qt5 libraries and tools:
+
+```
+sudo dnf install libqt5-qtbase-common-devel \
+  
+  rpm-build
 ```
 
 Clone repository:
