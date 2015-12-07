@@ -17,9 +17,7 @@ find . -type f -name Makefile -exec rm {} \;
 before proceeding with `qmake` or `qmake-qt5` (see below).
 
 
-## Ubuntu
-
-(Tested on Xubuntu 14.10 and Ubuntu 15.10)
+## Xubuntu 14.10 / Ubuntu 15.10
 
 On your console execute the following commands:
 
