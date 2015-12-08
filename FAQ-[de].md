@@ -78,6 +78,19 @@ make
 Fedora- und openSUSE-Anwender tippen `qmake-qt5` statt `qmake`. Siehe auch [Build for Linux](../Build for Linux).
 
 
+**Wenn ich Qt-SESAM nach Anleitung unter Ubuntu 14.01 LTS kompilieren, bricht `make` mit einem Compiler-Error ab. Ist das ein Fehler im Quellcode?**
+
+Es geht vermutlich um eine Meldung wie folgende:
+
+```
+ui_mainwindow.h: In member function ‘void Ui_MainWindow::retranslateUi(QMainWindow*)’:
+ui_mainwindow.h:829:29: error: ‘class QPlainTextEdit’ has no member named ‘setPlaceholderText’
+         notesPlainTextEdit->setPlaceholderText(QApplication::translate("MainWindow", "may be empty", 0));
+```
+
+Die Funktion `QPlainTextEdit::setPlaceholderText()` wurde in Qt 5.3 eingeführt. Deshalb kompiliert Qt-SESAM nur, wenn Sie Qt 5.3 oder neuer einsetzen.
+
+
 ## Nutzung
 
 **Wo finde ich die Datei, in der Qt-SESAM lokal seine Einstellungen speichert?**
