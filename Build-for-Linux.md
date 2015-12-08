@@ -2,7 +2,7 @@
 
 ## Prerequisites
 
- * Qt ≥ 5.3 including the modules "concurrent", "network" and "test"
+ * Qt ≥ 5.3 including the modules "concurrent", "network", "test" and "xml"
  * C++ compiler that supports C++11, e.g. GCC C++ ≥ 4.6
 
 ## Ensuring pristine builds
