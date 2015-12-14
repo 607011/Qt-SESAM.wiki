@@ -114,3 +114,10 @@ DELETE FROM domains WHERE userid = "id";
 ```
 
 `id` ist durch die tatsächliche Kennung zu ersetzen, die Sie in Qt-SESAM unter "Extras/Optionen/Synchronisieren/Sync-Server/Benutzername" eingetragen haben.
+
+
+**Ich habe Qt-SESAM über den Prozessmanager beendet. Nun behauptet die Software beim nächsten Start, dass bereits eine Instanz davon laufe. Was kann ich tun?**
+
+Starten Sie Qt-SESAM einfach mit dem Parameter `--force-start`.
+
+Alternativ können Sie die Lock-Datei "qt-sesam.lck" von Hand löschen. Unter Linux befindet sie sich im Verzeichnis /tmp, unter Windows in %USERPROFILE%\AppData\Local\Temp
