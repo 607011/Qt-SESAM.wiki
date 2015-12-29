@@ -5,6 +5,9 @@
  * Qt ≥ 5.3 including the modules "concurrent", "network", "test" and "xml"
  * C++ compiler that supports C++11, e.g. GCC C++ ≥ 4.6
 
+If you get an compile error like `error: ‘class QPlainTextEdit’ has no member named 
+‘setPlaceholderText’` you're probably using an outdated Qt version.
+
 ## Ensuring pristine builds
 
 In some cases `qmake` or `qmake-qt5` don't rebuild the Makefiles correctly after updating the repo with `git pull`. This may lead to compiler, linker and runtime errors. To prevent these please execute
