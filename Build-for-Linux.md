@@ -20,14 +20,14 @@ find . -type f -name Makefile -exec rm {} \;
 before proceeding with `qmake` or `qmake-qt5` (see below).
 
 
-## Xubuntu 14.10 / Ubuntu 15.10
+## Xubuntu 14.10 / Xubuntu 15.04 / Ubuntu 15.10
 
 On your console execute the following commands:
 
  1. To install missing packages:
 
   ```
-  sudo apt-get install qt5-default qttools5-dev-tools g++
+  sudo apt-get install make g++ binutils qt5-default qttools5-dev-tools
   ```
 
   Optionally: ```sudo apt-get install qtcreator```
