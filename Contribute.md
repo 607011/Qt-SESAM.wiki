@@ -4,7 +4,7 @@ The Qt-SESAM team would be glad if you like to contribute to the code. To do so,
 
 ## Coding guidelines
 
-Please adhere to the following C++ code style:
+Please adhere to the following C++ code style to maintain consistency across all .h and .cpp files:
  
  - Use two (2) spaces per indent.
  - Put curly braces on _same_ line for `for`/`while`/`if`….
@@ -17,3 +17,5 @@ Please adhere to the following C++ code style:
  - Omit type hints in identifiers (e.g. `pszName` to identify a pointer to a zero-terminated string is not acceptable).
  - Bind `*` and `&` in types/declarations to identifier (e.g. `int *value = Q_NULLPTR`;) and right `const`/`volatile` (e.g. `int *const *value`;).
  - Use speaking identifiers.
+ - Header files have to be suffixed by .h, C++ code files by .cpp.
+ - It's recommended to implement all functionality in .cpp files, not in the header files.
