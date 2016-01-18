@@ -127,9 +127,9 @@ Alternativ können Sie die Lock-Datei "qt-sesam.lck" von Hand löschen. Unter Li
 
 In sehr seltenen Fällen, die das Entwickler-Team noch nicht reproduzieren konnte, kann es passieren, dass Qt-SESAM ungültige Daten in die Datei QtSESAM.ini mit den Einstellungen schreibt. Unter Windows finden Sie diese Datei im Verzeichnis %APPDATA%/ct (einfach `%APPDATA%/ct` im Explorer eintippen), unter Linux im Verzeichnis ~/.config/ct. 
 
-Qt-SESAM legt bei jedem Speichern der Einstellungen eine Backup-Datei von QtSESAM.ini an, sofern Sie dieses Feature nicht unter "Extras/Optionen/Diverse/Backup der Einstellungen" deaktiviert haben. Diese Backup-Dateien befinden sich unter Windows in %USERPROFILE%\AppData\Local\ct\QtSESAM, unter Linux und OS X in ~/.local/share/ct/QtSESAM.
+Qt-SESAM legt bei jedem Speichern der Einstellungen eine Backup-Datei von QtSESAM.ini an, sofern Sie dieses Feature nicht unter "Extras/Optionen/Diverse/Backup der Einstellungen" deaktiviert haben. Diese Backup-Dateien befinden sich unter Windows in %USERPROFILE%\AppData\Local\ct\QtSESAM, unter Linux in ~/.local/share/ct/QtSESAM und unter Mac OS X in ~/Library/Application Support/ct/QtSESAM.
 
-Typischerweise schrumpft die Größe der Backup-Dateien auf wenige Dutzend oder hundert Bytes, falls beim Speichern der Einstellungen etwas schiefgegangen ist. Größere Dateien enthalten typischerweise gültige Daten. Kopieren Sie die jüngste Backup-Datei mit vermeintlich gültigen Daten einfach nach %APPDATA%/ct (Windows) beziehungsweise ~/.local/share/ct/QtSESAM (Linux, OS X) und benennen Sie sie in QtSESAM.ini um. Sie müssen Qt-SESAM zuvor beendet haben.
+Typischerweise schrumpft die Größe der Backup-Dateien auf wenige Dutzend oder hundert Bytes, falls beim Speichern der Einstellungen etwas schiefgegangen ist. Größere Dateien enthalten typischerweise gültige Daten. Kopieren Sie die jüngste Backup-Datei mit vermeintlich gültigen Daten einfach nach %APPDATA%/ct (Windows) oder ~/.local/share/ct/QtSESAM (Linux, OS X) und benennen Sie sie in QtSESAM.ini um. Sie müssen Qt-SESAM zuvor beenden.
 
 Nach dem Kopieren sollte Qt-SESAM das Masterpasswort wieder akzeptieren. 
 
