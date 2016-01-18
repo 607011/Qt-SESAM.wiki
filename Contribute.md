@@ -19,3 +19,7 @@ Please adhere to the following C++ code style to maintain consistency across all
  - Use speaking identifiers.
  - Header files have to be suffixed by .h, C++ code files by .cpp.
  - It's recommended to implement all functionality in .cpp files, not in the header files.
+
+## Licenses
+
+Qt-SESAM is licensed under the GNU General Public License v3 or later. So please take care not to use (third-party) code which doesn't comply with this license. 
