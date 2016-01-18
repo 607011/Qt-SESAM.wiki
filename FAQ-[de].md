@@ -134,6 +134,8 @@ Typischerweise schrumpft die Größe der Backup-Dateien auf wenige Dutzend oder 
 Nach dem Kopieren sollte Qt-SESAM das Masterpasswort wieder akzeptieren. 
 
 
-**Für den Fall, dass ich sterbe, sollen die Hinterbliebenen Zugriff auf die Dienste bekommen könne, für die ich mit Qt-SESAM die Zugangsdaten verwalte. Gibt es eine Möglichkeit, sämtliche Passwörter im Klartext zu exportieren, sodass ich einen Ausdruck davon zum Beispiel im Bankschließfach oder Tresor deponieren kann?**
+**Für den Fall, dass ich sterbe, sollen die Hinterbliebenen Zugriff auf die Dienste bekommen können, für die ich mit Qt-SESAM die Zugangsdaten verwalte. Gibt es eine Möglichkeit, sämtliche Passwörter im Klartext zu exportieren, sodass ich einen Ausdruck davon zum Beispiel im Bankschließfach oder Tresor deponieren kann?**
 
 Ja, dafür gibt es den Menüpunkte "Extras/Aktionen für Experten/Exportieren/Alle Logins im Klartext". Damit landen alle generierten und klassischen Passwörter nebst Informationen über die Domain und den Nutzernamen in einer Textdatei. Sie können diese Datei mit einem beliebigen Editor oder einer Textverarbeitung öffnen und von dort aus ausdrucken.
+
+Aber Vorsicht: Bewahren Sie den Ausdruck wirklich sicher auf. Nach dem Ausdruck sollten Sie die Datei mit den exportierten Logins sicher löschen, zum Beispiel mit [WipeFile](http://www.heise.de/download/wipefile-659d58ce658b281bf6f9cf67a485d91b-1453131271-2648164.html).
