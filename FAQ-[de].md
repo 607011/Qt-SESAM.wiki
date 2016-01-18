@@ -121,3 +121,14 @@ DELETE FROM domains WHERE userid = "id";
 Starten Sie Qt-SESAM einfach mit dem Parameter `--force-start`.
 
 Alternativ können Sie die Lock-Datei "qt-sesam.lck" von Hand löschen. Unter Linux befindet sie sich im Verzeichnis /tmp, unter Windows in %USERPROFILE%\AppData\Local\Temp
+
+
+**Hilfe! Nach Eingabe des Masterpassworts kommt die Meldung, dass es nicht richtig sei. Ich bin mir aber 100%ig sicher, dass ich das korrekte Passwort eingegeben habe. Wie komme ich jetzt an meine generierten Passwörter?**
+
+In sehr seltenen Fällen, die das Entwickler-Team noch nicht reproduzieren konnte, kann es passieren, dass Qt-SESAM ungültige Daten in die Datei QtSESAM.ini mit den Einstellungen schreibt. Unter Windows finden Sie diese Datei im Verzeichnis %APPDATA%/ct (einfach `%APPDATA%/ct` im Explorer eintippen), unter Linux im Verzeichnis ~/.config/ct. 
+
+Qt-SESAM legt bei jedem Speichern der Einstellungen eine Backup-Datei von QtSESAM.ini an, sofern Sie dieses Feature nicht unter "Extras/Optionen/Diverse/Backup der Einstellungen" deaktiviert haben. Diese Backup-Dateien befinden sich unter Windows in %USERPROFILE%\AppData\Local\ct\QtSESAM, unter Linux und OS X in ~/.local/share/ct/QtSESAM.
+
+Typischerweise schrumpft die Größe der Einstellungen-Datei QtSESAM.ini auf wenige Dutzend oder hundert Bytes, falls beim Schreiben etwas schiefgegangen ist. Größere Dateien enthalten typischerweise gültige Daten. Kopieren Sie die Backup-Datei mit dem jüngsten Zeitstempel im Dateinamen einfach nach %APPDATA%/ct (Windows) beziehungsweise ~/.local/share/ct/QtSESAM (Linux, OS X) und benennen Sie sie in QtSESAM.ini um. Sie müssen Qt-SESAM zuvor beendet haben.
+
+Nach dem Kopieren sollte Qt-SESAM das Masterpasswort wieder akzeptieren. 
