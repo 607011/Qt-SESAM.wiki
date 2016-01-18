@@ -2,6 +2,8 @@
 
 The Qt-SESAM team would be glad if you like to contribute to the code. To do so, please [fork](https://help.github.com/articles/fork-a-repo/) the repository, [create a clone](https://help.github.com/articles/cloning-a-repository/) of the forked repository on your local computer, add your code, test it thoroughly, check in your changes, then send us a [pull request](https://help.github.com/articles/using-pull-requests/) with the proposed changes.
 
+## Coding guidelines
+
 Please adhere to the following C++ code style:
  
  - 2 spaces per indent
