@@ -6,10 +6,14 @@ The Qt-SESAM team would be glad if you like to contribute to the code. To do so,
 
 Please adhere to the following C++ code style:
  
- - 2 spaces per indent
- - braces on same line for `for`/`while`/`if`...
- - braces on next line for function and class definitions
- - camelcase identifiers with first character in lowercase for variables (`thisIsAVariable`), in uppercase for classes and constants (`MyClass`, `MyConstant`)
- - no underscores in identifiers (`disallowed_variable_name`, `_also_unwanted`)
- - private member variables managed by a `QScopedPointer` pointing to a separate class (see [Using Private Classes and D-Pointers](http://zchydem.enume.net/2010/01/19/qt-howto-private-classes-and-d-pointers/), concise example in [tcpclient.h](https://github.com/ola-ct/Qt-SESAM/blob/master/Qt-SESAM/tcpclient.h)/[tcpclient.cpp](https://github.com/ola-ct/Qt-SESAM/blob/master/Qt-SESAM/tcpclient.cpp))
- - no type hints in identifiers (e.g. `pszName` to identify a pointer to a zero-terminated string is not acceptable)
+ - Use two (2) spaces per indent.
+ - Put curly braces on _same_ line for `for`/`while`/`if`….
+ - Put curly braces on _next_ line for function, `class` and `struct` definitions.
+ - Do not indent braces further than the preceding line.
+ - Use `void` to denote an empty argument list, e.g. `int generateUid(void)`.
+ - Use camelcase identifiers with first character in lowercase for variables (`thisIsAVariable`), in uppercase for classes and constants/enums (`MyClass`, `MyConstant`).
+ - Don't use underscores in identifiers (`disallowed_name_or_method`, `_alsoUnwanted`).
+ - Use private member variables managed by a `QScopedPointer` pointing to a separate class (see [Using Private Classes and D-Pointers](http://zchydem.enume.net/2010/01/19/qt-howto-private-classes-and-d-pointers/), concise example in [tcpclient.h](https://github.com/ola-ct/Qt-SESAM/blob/master/Qt-SESAM/tcpclient.h)/[tcpclient.cpp](https://github.com/ola-ct/Qt-SESAM/blob/master/Qt-SESAM/tcpclient.cpp)).
+ - Omit type hints in identifiers (e.g. `pszName` to identify a pointer to a zero-terminated string is not acceptable).
+ - Bind `*` and `&` in types/declarations to identifier (e.g. `int *value = Q_NULLPTR`;) and right `const`/`volatile` (e.g. `int *const *value`;).
+ - Use speaking identifiers.
