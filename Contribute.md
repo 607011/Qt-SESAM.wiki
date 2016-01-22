@@ -11,6 +11,7 @@ Please adhere to the following C++ code style to maintain consistency across all
  - Put curly braces on _next_ line for function, `class` and `struct` definitions.
  - Do not indent braces further than the preceding line.
  - Do not put `else` on the same line after the closing curly brace of `if` block.
+ - Enclose single-line blocks with curly braces, e.g. after `if` or `else`. Exception: A single-line block with only a `return` doesn't need to be enclosed with braces.
  - Use `void` to denote an empty argument list, e.g. `int generateUid(void)`.
  - Use camelcase identifiers with first character in lowercase for variables (`thisIsAVariable`), in uppercase for classes and constants/enums (`MyClass`, `MyConstant`).
  - Don't use underscores in identifiers (`disallowed_name_or_method`, `_alsoUnwanted`).
