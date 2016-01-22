@@ -18,7 +18,7 @@ Please adhere to the following C++ code style to maintain consistency across all
  - Bind `*` and `&` in types/declarations to identifier (e.g. `int *value = Q_NULLPTR`;) and right `const`/`volatile` (e.g. `int *const *value`;).
  - Use speaking identifiers.
  - Header files have to be suffixed by .h, C++ code files by .cpp.
- - It's recommended to implement all functionality in .cpp files, not in the header files.
+ - Please implement all functionality in .cpp files, not in the header files.
 
 ## Licenses
 
