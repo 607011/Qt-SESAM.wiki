@@ -22,4 +22,4 @@ Please adhere to the following C++ code style to maintain consistency across all
 
 ## Licenses
 
-Qt-SESAM is licensed under the GNU General Public License v3 or later. So please take care not to use (third-party) code which doesn't comply with this license. 
+Qt-SESAM is licensed under the GNU General Public License v3 or later. So please take care not to use (third-party) code which doesn't comply to this license. 
