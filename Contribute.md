@@ -16,7 +16,7 @@ Please adhere to the following C++ code style to maintain consistency across all
  - Use camelcase identifiers with first character in lowercase for variables (`thisIsAVariable`), in uppercase for classes and constants/enums (`MyClass`, `MyConstant`).
  - Don't use underscores in identifiers (`disallowed_name_or_method`, `_alsoUnwanted`).
  - Use private member variables managed by a `QScopedPointer` pointing to a separate class (see [Using Private Classes and D-Pointers](http://zchydem.enume.net/2010/01/19/qt-howto-private-classes-and-d-pointers/), concise example in [tcpclient.h](https://github.com/ola-ct/Qt-SESAM/blob/master/Qt-SESAM/tcpclient.h)/[tcpclient.cpp](https://github.com/ola-ct/Qt-SESAM/blob/master/Qt-SESAM/tcpclient.cpp)).
- - Omit type hints in identifiers (e.g. `pszName` to identify a pointer to a zero-terminated string is not acceptable).
+ - Omit [type hints in identifiers](https://en.wikipedia.org/wiki/Hungarian_notation) (e.g. `pszName` to identify a pointer to a zero-terminated string is not acceptable).
  - Bind `*` and `&` in types/declarations to identifier (e.g. `int *value = Q_NULLPTR`;) and right `const`/`volatile` (e.g. `int *const *value`;).
  - Use speaking identifiers.
  - Header files have to be suffixed by .h, C++ code files by .cpp.
