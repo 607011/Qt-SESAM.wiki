@@ -26,7 +26,7 @@ Please adhere to the following C++ code style to maintain consistency across all
 
 ## Keep up to date
 
-Before you send us a [pull request](https://help.github.com/articles/using-pull-requests/) it's mandatory that you first update the branch you're working with the latest changes from the repository you forked from. For this to happen you have to [configure a remote that points to the upstream repository](https://help.github.com/articles/configuring-a-remote-for-a-fork/) once for the local clone of your fork:
+Before you send us a [pull request](https://help.github.com/articles/using-pull-requests/) it's mandatory that you first update the branch you're working on with the latest changes from the repository you forked from. For this to happen you have to [configure a remote that points to the upstream repository](https://help.github.com/articles/configuring-a-remote-for-a-fork/) once for the local clone of your fork:
 
 ```
 git remote add upstream https://github.com/ola-ct/Qt-SESAM.git
@@ -59,9 +59,15 @@ Please always follow the scheme "Issue-xy" (where xy denotes the issue number) t
 
 You can now make your changes. 
 
-Before committing please test your code extensively.
+Before committing with `git commit …` please test your code extensively.
 
-After committing and before pushing you have to update your branch with the potential changes found in the master branch (see "Keep up to date" above). If merge conflicts occured, resolve them. Then test again before committing.
+After committing and before pushing you have to update your branch with the potential changes found in the master branch: After executing the steps described in "Keep up to date" type:
+
+```
+git merge master
+```
+
+If merge conflicts occured, resolve them. Then test again before committing.
 
 You may then [push](https://help.github.com/articles/pushing-to-a-remote/) the changes to your fork:
 
@@ -72,6 +78,21 @@ git push -u origin Issue-987
 The `-u` tells git to add a remote for that branch. You can omit this switch in later pushes.
 
 If you'd like to share your changes please send us a [pull request](https://help.github.com/articles/using-pull-requests/).
+
+
+## Working on an existing branch
+
+If you've never worked on the branch you want to modify, you have to the branch from upstream:
+
+```
+git pull upstream Issue-987
+```
+
+If the branch already exists in your fork you can skip that step and directly enter that branch:
+
+```
+git checkout Issue-987
+```
 
 ## Licenses
 
