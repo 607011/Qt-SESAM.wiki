@@ -1,5 +1,7 @@
 # How to contribute
 
+## In a nutshell 
+
 The Qt-SESAM team would be glad if you like to contribute to the code. To do so, please [fork](https://help.github.com/articles/fork-a-repo/) the repository, [create a clone](https://help.github.com/articles/cloning-a-repository/) of the forked repository on your local computer, add your code, test it thoroughly, check in your changes, then send us a [pull request](https://help.github.com/articles/using-pull-requests/) with the proposed changes.
 
 ## Coding guidelines
@@ -21,6 +23,55 @@ Please adhere to the following C++ code style to maintain consistency across all
  - Use speaking identifiers.
  - Header files have to be suffixed by .h, C++ code files by .cpp.
  - Please implement all functionality in .cpp files, not in the header files.
+
+## Keep up to date
+
+Before you send us a [pull request](https://help.github.com/articles/using-pull-requests/) it's mandatory that you first update the branch you're working with the latest changes from the repository you forked from. For this to happen you have to [configure a remote that points to the upstream repository](https://help.github.com/articles/configuring-a-remote-for-a-fork/) once for the local clone of your fork:
+
+```
+git remote add upstream https://github.com/ola-ct/Qt-SESAM.git
+```
+
+After that you can [sync the fork](https://help.github.com/articles/syncing-a-fork/). First, fetch the branches and their respective commits from the upstream repository:
+
+```
+git fetch upstream
+```
+
+Then make sure that "master" is up to date by making it the active branch and merging the most recent commits from the upstream repository:
+
+```
+git checkout master
+git merge upstream/master
+```
+
+## Working on a new issue
+
+It's not recommended to work on issues that are not known to the public. If no appropriate issue has been filed, please [do so](https://github.com/ola-ct/Qt-SESAM/issues) before you commence. You'll need the issue number (#…) for further reference.
+
+Let's say you want to work on issue #987 then create a new branch to work in:
+
+```
+git checkout -b Issue-987
+```
+
+Please always follow the scheme "Issue-xy" (where xy denotes the issue number) to name a branch.
+
+You can now make your changes. 
+
+Before committing please test your code extensively.
+
+After committing and before pushing you have to update your branch with the potential changes found in the master branch (see "Keep up to date" above). If merge conflicts occured, resolve them. Then test again before committing.
+
+You may then [push](https://help.github.com/articles/pushing-to-a-remote/) the changes to your fork:
+
+```
+git push -u origin Issue-987
+```
+
+The `-u` tells git to add a remote for that branch. You can omit this switch in later pushes.
+
+If you'd like to share your changes please send us a [pull request](https://help.github.com/articles/using-pull-requests/).
 
 ## Licenses
 
