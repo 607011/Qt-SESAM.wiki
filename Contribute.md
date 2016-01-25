@@ -82,7 +82,7 @@ If you'd like to share your changes please send us a [pull request](https://help
 
 ## Working on an existing branch
 
-If you've never worked on the branch you want to modify, you have to the branch from upstream:
+If you've never worked on the branch you want to modify, you have to pull the branch from upstream:
 
 ```
 git pull upstream Issue-987
