@@ -20,6 +20,46 @@ find . -type f -name Makefile -exec rm {} \;
 before proceeding with `qmake` or `qmake-qt5` (see below).
 
 
+## Debian 9
+
+On your console execute the following commands:
+
+ 1. To install missing packages:
+
+  ```
+  su -
+  apt-get install git make g++ binutils qt5-default qt5-qmake qttools5-dev-tools
+  exit
+  ```
+
+  Optionally: ```sudo apt-get install qtcreator```
+
+ 2. To clone the repository (beforehand `cd` to a directory of your choice to store the cloned repository):
+
+  ```
+  git clone git://github.com/ola-ct/Qt-SESAM.git
+  ```
+
+ 3. To enter project directory:
+
+  ```
+  cd Qt-SESAM
+  ```
+
+ 4. To update the language files (currently only for German)
+ 
+  ```
+  lrelease Qt-SESAM/Qt-SESAM.pro
+  ```
+
+ 5. To build
+
+  ```
+  qmake
+  make
+  make check
+  ```
+
 ## Xubuntu 14.10 / Xubuntu 15.04 / Ubuntu 15.10
 
 On your console execute the following commands:
